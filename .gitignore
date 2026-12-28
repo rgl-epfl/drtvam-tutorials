@@ -1,2 +1,7 @@
 .ipynb_checkpoints/
 
+
+# Files which are written by the notebooks
+benchy.ply
+patterns.npz
+results/
